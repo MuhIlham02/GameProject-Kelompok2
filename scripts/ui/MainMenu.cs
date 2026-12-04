@@ -7,6 +7,11 @@ public partial class MainMenu : Control
 
 	public override void _Ready()
 	{
+		if (GameManager.Instance != null)
+		{
+			GameManager.Instance.CanPause = false;
+		}
+
 		_btnPlay = GetNode<Button>("BtnPlay");
 		_btnQuit = GetNode<Button>("BtnQuit");
 
@@ -17,7 +22,14 @@ public partial class MainMenu : Control
 	private void OnPlayPressed()
 	{
 		GD.Print("Tombol PLAY diklik!");
-		GetTree().ChangeSceneToFile("res://scenes/Bedroom.tscn");
+		if (GameManager.Instance != null)
+		{
+			GameManager.Instance.StartNewGame();
+		}
+		else
+		{
+			GetTree().ChangeSceneToFile("res://scenes/Bedroom.tscn");
+		}
 	}
 
 	private void OnQuitPressed()
