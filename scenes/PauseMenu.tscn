@@ -63,8 +63,7 @@ theme_override_fonts/font = ExtResource("2_komsw")
 theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_ow34m")
 theme_override_styles/hover = SubResource("StyleBoxTexture_826wr")
-text = "RESUME
-"
+text = "RESUME"
 
 [node name="BtnSettings" type="Button" parent="VBoxContainer" unique_id=1897633002]
 custom_minimum_size = Vector2(100, 40)
@@ -74,7 +73,7 @@ theme_override_fonts/font = ExtResource("2_komsw")
 theme_override_font_sizes/font_size = 20
 theme_override_styles/normal = SubResource("StyleBoxTexture_2nypq")
 theme_override_styles/hover = SubResource("StyleBoxTexture_l4mxc")
-text = "SETIINGS"
+text = "SETTINGS"
 
 [node name="BtnQuit" type="Button" parent="VBoxContainer" unique_id=1093614723]
 custom_minimum_size = Vector2(100, 40)

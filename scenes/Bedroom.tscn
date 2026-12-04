@@ -1,6 +1,7 @@
 [gd_scene format=4 uid="uid://bnk2qjg3g6v5"]
 
 [ext_resource type="Texture2D" uid="uid://b6pfy0geymvlj" path="res://assets/TopDownHouse_FloorsAndWalls_OpenDoors.png" id="1_60bc4"]
+[ext_resource type="Script" uid="uid://b2yykfxhomjns" path="res://scripts/rooms/BedroomController.cs" id="1_mj81a"]
 [ext_resource type="Texture2D" uid="uid://bsy4vdrelwjvv" path="res://assets/TopDownHouse_FloorsAndWalls.png" id="2_0iscw"]
 [ext_resource type="Texture2D" uid="uid://dujyulss64xho" path="res://assets/TopDownHouse_DoorsAndWindows.png" id="3_1asw2"]
 [ext_resource type="Texture2D" uid="uid://d3ibj5t7t7etv" path="res://assets/beds_BR.png" id="4_mj81a"]
@@ -1496,6 +1497,7 @@ size = Vector2(5, 32)
 size = Vector2(6, 33)
 
 [node name="Bedroom" type="Node2D" unique_id=1819504786]
+script = ExtResource("1_mj81a")
 
 [node name="PauseMenu" parent="." unique_id=1342471769 instance=ExtResource("12_1asw2")]
 
